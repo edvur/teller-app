@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/teller-app/sw.js', { scope: '/teller-app/' })})}
